@@ -37,7 +37,7 @@ If this happens, cancel `yarn dev` then run `yarn serve`. This will bypass the p
 
 ## Docs
 
-- [ENVIRONMENT >>](Setup/environment.md)
+- [ENVIRONMENT >>](Setup/environment)
 - [SETUP >>](Setup/setup.md)
 - [SSH >>](Setup/ssh.md)
 - [ENV >>](Setup/env.md)

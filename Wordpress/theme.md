@@ -1,5 +1,3 @@
-# Theme Settings
-
 Click the tab at the top, **Theme**, then the sub menu **Settings**.
 
 ## Fonts

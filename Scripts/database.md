@@ -1,5 +1,3 @@
-# Database Deployment
-
 ## Push
 
 `yarn db:push`

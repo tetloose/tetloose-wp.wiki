@@ -1,5 +1,3 @@
-# Cloning
-
 ## From
 
 `yarn clone:from`

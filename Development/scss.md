@@ -1,5 +1,3 @@
-# SCSS
-
 Project styles, these styles are loaded everywhere, they are cached via a hash, this means they will only be downloaded if the file changes. The aim is to only provide what we need when we need it.
 
 ## Project styles

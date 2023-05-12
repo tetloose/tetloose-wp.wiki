@@ -1,5 +1,3 @@
-# Components
-
 Components are stored in `src/js/components`.
 
 ## Folder Structure

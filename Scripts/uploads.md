@@ -1,5 +1,3 @@
-# Wordpress Uploads
-
 ## Push
 
 `yarn uploads:push`

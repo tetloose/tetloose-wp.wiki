@@ -1,5 +1,3 @@
-# Typescript
-
 Entry `src/app.ts`.
 
 This will load in components, figures, iframes, videoIframes and the intersection observer.

@@ -1,5 +1,3 @@
-# Commands
-
 - `yarn dev`: Development
 - `yarn build`: Build project for deployment
 - `yarn deploy`: see [Deployment](Docs/Development/deployment.md) docs

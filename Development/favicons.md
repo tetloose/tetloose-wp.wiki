@@ -1,5 +1,3 @@
-# Favicons
-
 Update `src/favicon/favicon.png`, then run: `yarn favicons`.
 
 Favicons will be auto generated and added to `web/app/themes/tetloose-theme/favicons`.

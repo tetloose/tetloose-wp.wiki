@@ -1,5 +1,3 @@
-# Static Content
-
 The idea is to content manage every part of a project, this alleviates the need to make code changes.
 
 Click the tab at the top, **Static Content**. This will give you several sub menu's.

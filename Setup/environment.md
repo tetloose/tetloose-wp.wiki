@@ -1,5 +1,3 @@
-# Local environment
-
 Tetloose WP has only been tested on Mac OS.
 
 This isn't a tutorial for setting up a local environment.

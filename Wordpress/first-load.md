@@ -1,5 +1,3 @@
-# First Load
-
 ## Installing Wordpress
 
 Once the project has been set up using `yarn setup`, open your browser and goto the project host i.e. `project-name.test/wp/wp-admin`.

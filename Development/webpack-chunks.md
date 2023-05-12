@@ -1,5 +1,3 @@
-# Webpack Chunks
-
 When creating a new component for the project, you need to make the component available to Webpack as a chunk. These components get added to a global Object thats run though an intersection observer, this observer watches until the component is visible on the screen, then it will load its associated files.
 
 ## Creating a new Chunk

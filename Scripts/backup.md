@@ -1,5 +1,3 @@
-# Backup
-
 `yarn backup`
 
 Follow the prompts:

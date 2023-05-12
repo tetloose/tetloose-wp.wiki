@@ -1,5 +1,3 @@
-# Setup
-
 This setup uses [Valet](https://laravel.com/docs/9.x/).
 
 Another option is to use [Trellis](https://roots.io/trellis/docs/installation/).

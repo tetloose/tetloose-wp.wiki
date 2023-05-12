@@ -1,5 +1,3 @@
-# Components
-
 Tetloose-WP relies on ACF Flexible Content to build page layouts.
 
 ## Flexible Content

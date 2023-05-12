@@ -1,5 +1,3 @@
-# SSH
-
 Make sure you have SSH access to your staging / production environment.
 
 ## SSH Local config

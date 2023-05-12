@@ -1,5 +1,3 @@
-# News Landing
-
 News is a custom post type set up in ACF. It has an option page, this page is used to create the styles for `/news`.
 
 Goto **News** -> **News Landing**.

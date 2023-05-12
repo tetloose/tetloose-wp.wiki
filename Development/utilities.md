@@ -1,5 +1,3 @@
-# Utilities
-
 ## Figures
 
 ### TS Helper

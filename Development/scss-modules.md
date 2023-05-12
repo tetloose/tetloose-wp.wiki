@@ -1,5 +1,3 @@
-# SCSS Modules
-
 Webpack will treat any file within `src/js/components/*` that is prefixed `*.module.scss` as a css module.
 
 Once it's included into a component Webpack will generate a *.module.scss.d.ts file with its types. Allowing you to pass the object to a components class name with Typescript.

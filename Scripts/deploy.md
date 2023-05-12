@@ -1,5 +1,3 @@
-# Deploy
-
 ## Initial Setup
 
 1. Setup a database for Wordpress on Production / Staging

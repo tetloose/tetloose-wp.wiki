@@ -1,5 +1,3 @@
-# ENV
-
 ## DEVELOPMENT PROXY
 
 This will be the linked project host i.e. **project-name.test**.

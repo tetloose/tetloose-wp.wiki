@@ -1,5 +1,3 @@
-# Icons
-
 Build an icon pack using [icomoon.io](https://icomoon.io/), download your icon pack.
 
 ## Extract from the zip

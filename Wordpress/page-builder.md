@@ -1,5 +1,3 @@
-# Page Builder
-
 This is a user friendly name given to the components.
 
 The page builder exists on every page / post, allows you build custom pages / posts using the available components using ACF Flexible Content.

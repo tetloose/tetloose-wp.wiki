@@ -1,5 +1,3 @@
-# Package
-
 Creates a zip for standard Wordpress deployment.
 
 `yarn package`

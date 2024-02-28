@@ -1,30 +1,32 @@
 Entry `src/app.ts`.
 
-This will load in components, figures, iframes, videoIframes and the intersection observer.
+This will load in components either as preload or via the intersection observer.
 
 # Observer
 
 `src/utilities/observer.utilities`
 
-This will observe the document, if a component, figure, iframe or videoIframe hits the intersection it will load it.
+This will observe the document, if a component hits the intersection it will load it. If a component has a data attribute of `data-preload="true"` it will be auto loaded before it's visible. This is useful for components like headers and footers.
 
 ## Components
 
-Component stored in `src/js/components`.
+Components are stored in `src/components`.
 
 ### PHP Component
 
 - components-{component-name}.php
 - {component-name}-component.php
 
-These components require a few attributes:
+These components can accept a few attributes:
 
 - `data-module="ComponentName"` (optional)
+- `data-preload="true"` (optional)
 - `data-animation="animation-name"` (optional)
+- `data-duration="animation-name"` (optional)
 - `data-styles="scss-module-class-name"` (optional)
 - `class="class-names"` (optional)
 
-To add custom animations see: `src/scss/utils/animate.scss`.
+To add custom loading animations see: `src/scss/utils/load.scss`.
 
 ### TS Component
 
@@ -34,36 +36,41 @@ This is a Class with the same name as data-module, e.g. `ComponentName`
 
 ```
 import styles from './component-name.module.scss'
-import { ComponentClass } from '../../utilities'
+import { ComponentClass } from '@utilities'
 
 export class ComponentName extends ComponentClass {
     constructor(module: HTMLElement) {
         super(module)
+
+        this.css(module, styles)
+        this.setState()
+    }
+
+    setState(): void {
         this.state = {
             position: 0
         }
-        this.cssModule(this.module, styles)
 
-        this.myCustomFunction()
+        this.addEventListeners()
     }
 
-    myCustomFunction(): void {
-        console.log('my custom function')
+    addEventListeners(): void {
+        console.log('event listeners defined here')
     }
 }
 
 export default (module: HTMLElement) => new ComponentName(module)
 ```
 
-See `src/js/utilities/component-class.utilities.ts` for the extended Class.
+See `src/utilities/component-class.utilities.ts` for the extended Class.
 
 We need to now tell Webpack that we want to create a dynamic module for this component.
 
-add a new key value to `src/js/config/modules.config.ts` object.
+add a new key value to `src/config/modules.config.ts` object.
 
 ```
 export const modules = {
-    ComponentName: () => import(/* webpackChunkName: "component-name" */ '../components/component-name/component-name.component')
+    ComponentName: () => import(/* webpackChunkName: "component-name" */ '@components/component-name/component-name.component')
 }
 ```
 
@@ -77,13 +84,13 @@ Reference the styles in the Constructor:
 
 ```
     constructor(module: HTMLElement) {
-        this.cssModule(this.module, styles)
+        this.css(module, styles)
     }
 ```
 
 Reference the style names in your markup `data-styles="class-name"`, add **.class-name {background-color: hotpink}** to `./component-name.module.scss`.
 
-The **cssModule** function will loop though and apply the css module class name to any element with this data-attribute.
+The **css** function will loop though and apply the css module class name to any element with this data-attribute.
 
 Webpack will auto generate a TypeScript Definition file for each class name added. `component-name.module.scss.d.ts`.
 
@@ -105,7 +112,7 @@ See [SCSS >>](scss).
 
 `{component-name}.test.ts`
 
-Jest is set up for testing, the naming convention is `{component-name}.test.ts`. See [Jest Docs >>](https://jestjs.io/docs/getting-started).
+Jest is set up for testing, the naming convention is `{component-name}.test.ts`. See [Vitest Docs >>](https://vitest.dev/guide/).
 
 See [TESTING >>](testing).
 

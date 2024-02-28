@@ -1,4 +1,4 @@
-Components are stored in `src/js/components`.
+Components are stored in `src/components`.
 
 ## Folder Structure
 
@@ -20,7 +20,7 @@ PHP files will be automatically picked up, run though PHPCS linting, then moved 
 
 ### ACF Flexible Content File
 
-Files with the prefix `components-{component-name}.php` are treated as ACF Flexible Content files, this will be picked up by the component loader `src/js/components/loaders/component-loader.php`. The loader will recursively look though `web/app/themes/tetloose-theme/components/` for any **.php** file that starts with `components-` and automatically make it available to ACF.
+Files with the prefix `components-{component-name}.php` are treated as ACF Flexible Content files, this will be picked up by the component loader `src/components/loaders/component-loader.php`. The loader will recursively look though `web/app/themes/tetloose-theme/components/` for any **.php** file that starts with `components-` and automatically make it available to ACF.
 
 For more info about ACF Flexible Content check out the docs: [ACF Flexible Content](https://www.advancedcustomfields.com/resources/flexible-content/).
 

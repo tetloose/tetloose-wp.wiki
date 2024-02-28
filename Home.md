@@ -24,10 +24,10 @@ See [Workspaces](https://marketplace.visualstudio.com/items?itemName=Fooxly.work
 - Favicon generation
 - Icon generation from [icomoon](https://icomoon.io/)
 - PHP linting
-- Modern js
-- Jest
+- Typescript
 - SCSS modules
 - SCSS
+- Vitest
 - WCAG AAA
 - Performance optimized with dynamic Module loading
 
@@ -55,7 +55,7 @@ If this happens, cancel `yarn dev` then run `yarn serve`. This will bypass the p
 - [TESTING >>](testing)
 - [UTILITIES >>](utilities)
 - [ICONS >>](icons)
-- [FAVICONS >>](favicons)
+- [FAVICON >>](favicon)
 
 ## Scripts
 

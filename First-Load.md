@@ -53,7 +53,8 @@ If you get a php error `Warning: require_once(/`, it means the theme hasn't been
 ### ACF Fields
 
 1. Goto **ACF** -> **Field Groups** -> **Sync available** and sync all the files.
-2. Goto **ACF** -> **Post Types** -> **Sync available** and sync all post types.
+2. Goto **ACF** -> **Options Pages** -> **Sync available** and sync all the files.
+3. Goto **ACF** -> **Post Types** -> **Sync available** and sync all post types.
 
 ### Pages
 

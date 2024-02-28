@@ -1,42 +1,25 @@
-## Figures
+## Figure
 
 ### TS Helper
 
-`src/js/utilities/figures.utilities.ts`
+`src/components/figure/figure.component.ts`
 
-```
-<figure
-    data-styles="figure-css-module-styles"
-    class="u-figure js-figure u-skeleton-figure"
-    data-animation="fade-in"
-    data-duration="200"
-    data-alt="This is alt text"
-    data-src="https://picsum.photos/400/500"
-    data-srcset="https://picsum.photos/700/800 1440w, https://picsum.photos/600/700 1024w, https://picsum.photos/500/600 960w, https://picsum.photos/400/500 480w"
-    data-size="cover"
-    data-rest="title='test title' data-anything='so on and so forth'"
-></figure>
+### PHP
 
-```
-
-### PHP Partial
-
-`src/js/components/partials/partials-figure.php`
+`src/components/figure/figure.php`
 
 ```
 <?php
 $image = get_field( 'image' );
 
 get_template_part(
-    'components/partials-figure',
+    'components/figure',
     null,
     array(
-        'image' => $image,
-        'styles' => 'image-css-module-styles',
-        'class_names' => 'class-names',
-        'animation' => 'fade-in',
-        'animation_duration' => 200,
-        'rest' => 'title="test title" data-anything="cool"'
+        'image' => esc_attr( $image ),
+        'styles' => 'css-module',
+        'class_names' => 'css-class-names',
+        'animation_duration' => 400,
     )
 );
 ?>
@@ -44,81 +27,28 @@ get_template_part(
 
 ## iFrames
 
+Pass in a whole iframe and re-build it to fade in.
+
 ### TS Helper
 
-`src/js/utilities/iframes.utilities.ts`
+`src/components/iframe/iframe.component.ts`
 
-```
-<div
-    data-styles="iframe-css-module-styles"
-    class="u-media ratio-16x9 js-iframe u-skeleton-media"
-    data-animation="fade-in"
-    data-duration="200"
-    data-src="https://www.youtube.com/embed/j6JppVyKE-k?autoplay=1&mute=1"
-    data-rest="title='YouTube video player' frameborder='0' allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share' allowfullscreen">
-</div>
+### PHP
 
-```
-
-### PHP Partial
-
-`src/js/components/partials/partials-iframe.php`
+`src/components/iframe/iframe.component.ts`
 
 ```
 <?php
 $iframe = get_field( 'iframe' );
 
 get_template_part(
-    'components/partials-iframe',
+    'components/iframe',
     null,
     array(
-        'src' => $iframe,
-        'styles' => '',
-        'class_names' => 'ratio-16x9',
-        'animation' => 'fade-in',
-        'animation_duration' => 200,
-        'rest' => ''
-    )
-);
-?>
-```
-
-## Video iFrames (YouTube Vimeo)
-
-Wordpress allows you to paste a YouTube or Vimeo link directly into the content editor, the editor will automatically build an iFrame for you. To style this correctly we need to convert the output into a string, strip out any paragraph tags, then place the iFrame into a div with the utility classes. The TS helper does this for you.
-
-### TS Helper
-
-`src/js/utilities/iframes.utilities.ts`
-
-```
-<div
-    data-styles=""
-    class="js-videoIframe"
-    data-video="{iFrame}"
-    data-size="ratio-16x9"
-    data-animation="fade-in"
-    data-duration="200"></div>
-```
-
-### PHP Partial
-
-`src/js/components/partials/partials-video.php`
-
-```
-<?php
-$video = get_field( 'video' );
-
-get_template_part(
-    'components/partials-video',
-    null,
-    array(
-        'styles' => '',
-        'class_names' => '',
-        'video' => esc_attr( $video ),
-        'ratio' => 'ratio-16x9',
-        'animation' => 'fade-in',
-        'animation_duration' => 200
+        'element' => esc_attr( $iframe ),
+        'styles' => esc_attr( $video_partial->styles() ),
+        'class_names' => esc_attr( $video_partial->class_names() ),
+        'animation_duration' => 400,
     )
 );
 ?>
@@ -128,7 +58,7 @@ get_template_part(
 
 ### PHP Partial
 
-`src/js/components/partials/partials-content.php`
+`src/components/partials/partials-content.php`
 
 ```
 <?php
@@ -152,7 +82,7 @@ Used with embedded forms.
 
 ### PHP Partial
 
-`src/js/components/partials/partials-form.php`
+`src/components/partials/partials-form.php`
 
 ```
 <?php
@@ -165,38 +95,6 @@ get_template_part(
         'styles' => '',
         'class_names' => '',
         'form' => $form,
-    )
-);
-?>
-```
-
-## Logo
-
-Adding logos
-
-### PHP Partial
-
-`src/js/components/partials/partials-logo.php`
-
-```
-<?php
-$logo = get_field( 'logo' );
-
-get_template_part(
-    'components/partials-logo',
-    null,
-    array(
-        'image' => $logo,
-        'href' => home_url( '/' ),
-        'styles' => '',
-        'class_names' => '',
-        'mobile_width' => 100,
-        'desktop_width' => 200,
-        'figure_styles' => '',
-        'figure_class_names' => '',
-        'animation' => 'fade-in',
-        'animation_duration' => 200,
-        'rest' => ''
     )
 );
 ?>
@@ -230,7 +128,7 @@ Acf Navigation field
 
 ### PHP Component
 
-`src/js/components/navigation/navigation-component.php`
+`src/components/navigation/navigation-component.php`
 
 ```
 <?php
@@ -255,13 +153,13 @@ get_template_part(
 
 ### TS File
 
-`src/js/components/navigation/navigation.component.ts`
+`src/components/navigation/navigation.component.ts`
 
 `this.subNav(this.module, styles['sub-nav__item'], styles['is-active'])` removes unwanted wp class names and populates active states with css module classes.
 
 ### Styles
 
-`src/js/components/navigation/navigation.module.scss`
+`src/components/navigation/navigation.module.scss`
 
 ## Links
 
@@ -269,7 +167,7 @@ Acf Link fields.
 
 ### PHP Partial
 
-`src/js/components/partials/partials-link.php`
+`src/components/partials/partials-link.php`
 
 ```
 <?php
@@ -293,7 +191,7 @@ Links with icons instead of text.
 
 ### PHP Partial
 
-`src/js/components/partials/partials-navlink.php`
+`src/components/partials/partials-navlink.php`
 
 ```
 <?php
@@ -313,16 +211,15 @@ get_template_part(
 ?>
 ```
 
-
 ## Excerpt
 
 Add an excerpt to page / post via **add-posts** component.
 
-The component is styled in `src/js/components/add-posts/add-posts.module.scss`, the partial can take styles or class names. The post type is automatically added to the partial so you can attach different styles per post type.
+The component is styled in `src/components/add-posts/add-posts.module.scss`, the partial can take styles or class names. The post type is automatically added to the partial so you can attach different styles per post type.
 
 ### PHP Partial
 
-`src/js/components/partials/partials-navlink.php`
+`src/components/partials/partials-navlink.php`
 
 ```
 <?php
@@ -341,9 +238,9 @@ The component is styled in `src/js/components/add-posts/add-posts.module.scss`, 
 
 TypeScript function to create html grid elements wrapped in a content element.
 
-- `src/js/html/row.html.ts`
-- `src/js/html/column.html.ts`
-- `src/js/html/content.html.ts`
+- `src/element/row.element.ts`
+- `src/element/column.element.ts`
+- `src/element/content.element.ts`
 
 
 ```

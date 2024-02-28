@@ -2,7 +2,7 @@ This is a user friendly name given to the components.
 
 The page builder exists on every page / post, allows you build custom pages / posts using the available components using ACF Flexible Content.
 
-On first sync of ACF, you will have access to every component ever built for Tetloose-WP, but they don't actually exist in `src/js/components` only the core ones.
+On first sync of ACF, you will have access to every component ever built for Tetloose-WP, but they don't actually exist in `src/components` only the core ones.
 
 1. add-posts
 2. archive

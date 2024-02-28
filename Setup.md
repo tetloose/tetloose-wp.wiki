@@ -45,6 +45,7 @@ See [SSH](ssh)
 
 1. `cd ~/path-to-repo/tetloose-wp`
 2. `yarn setup`
+3. Follow GUI for setup location
 
 Set up will first generate a **.env** file in the project root, this is a template, manually input the values.
 

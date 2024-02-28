@@ -19,4 +19,4 @@ Upload `src/icons/selection.json` to [icomoon.io](https://icomoon.io/), edit you
 
 # Navigation
 
-[FAVICONS >>](favicons)
+[FAVICON >>](favicon)

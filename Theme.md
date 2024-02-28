@@ -33,12 +33,12 @@ Each component has it's own **Styles** tab, where you can assign various styles 
 
 ## Php wrapper components
 
-These files are used to import headers, footers etc. These includes are pre set up in **Tetloose-theme** so we only need to define the routes in `src/js/components/wrapper/**/*`
+These files are used to import headers, footers etc. These includes are pre set up in **Tetloose-theme** so we only need to define the routes in `src/components/wrapper/**/*`
 
 You can switch out different components for the theme header / footer in the below files:
 
-- `src/js/components/wrapper/wrapper-header.php`
-- `src/js/components/wrapper/wrapper-footer.php`
+- `src/components/wrapper/wrapper-header.php`
+- `src/components/wrapper/wrapper-footer.php`
 
 # Navigation
 

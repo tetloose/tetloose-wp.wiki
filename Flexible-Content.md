@@ -4,7 +4,7 @@ Tetloose-WP relies on ACF Flexible Content to build page layouts.
 
 **ACF** -> **Shared Fields** -> **Components**
 
-This is a list of available components, the names should match the directory in `src/js/components` or be kind of similar so you know what they are.
+This is a list of available components, the names should match the directory in `src/components` or be kind of similar so you know what they are.
 
 You can add remove Components here. Once you've created your fields, click **Save Changes**. You can then select this new component using the page builder button on pages and posts.
 

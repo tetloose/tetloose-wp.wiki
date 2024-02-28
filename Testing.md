@@ -1,8 +1,6 @@
-Jest is setup, run `yarn test` to perform unit tests.
+*Vitest** handles the tests, it's built on **jest** and much nicer to work with. Any file with `*.test.ts` will be picked up in the testing environment.
 
-Tests are placed within the components **src/js/component/component-name**. They are prefixed with `component-name.test.ts`.
-
-Update a Jest Snapshot run `yarn update-snapshot`.
+It's recommended to run **Vitest** along side the dev environment `yarn test`. This will monitor tests and error if tests fail. Tests will fail on `yarn gen:component` but it will help you fix the issues mainly adding the module name to `modules.config.ts`.
 
 # Navigation
 

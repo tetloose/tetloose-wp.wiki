@@ -22,9 +22,9 @@ If other elements in the project are outside of a component, then add them here.
 
 See component files:
 
-- `src/js/components/pages/page-no-posts.php`
-- `src/js/components/pages/page-password.php`
-- `src/js/components/pages/page-404.php`
+- `src/components/pages/page-no-posts.php`
+- `src/components/pages/page-password.php`
+- `src/components/pages/page-404.php`
 
 # Navigation
 

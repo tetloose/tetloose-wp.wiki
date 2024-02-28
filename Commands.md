@@ -18,10 +18,8 @@ This will depending on your env variables, SSH into staging / production, create
 - `yarn coverage`: Run Vitest coverage report.
 - `yarn lint`: Run Eslint / Stylelint.
 - `yarn lint:fix`: Auto-fix issues.
-- `yarn favicon`: See [Favicon](favicon).
-- `yarn deploy`: see [Deploy](deploy).
-- `yarn add-component`: see [Add Component](add-component).
-- `yarn git:commit`: Commits all files within your branch, prompt for commit message.
+- `yarn favicon`: Generate a favicon.
+- `yarn deploy`: Deploy project to an env.
 - `yarn uploads:push`: Push uploads to an environment.
 - `yarn uploads:pull`: Pull uploads from an environment to local.
 - `yarn db:push`: Push database to an environment.

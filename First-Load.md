@@ -60,7 +60,7 @@ If you get a php error `Warning: require_once(/`, it means the theme hasn't been
 
 Goto **Pages** and create a new page.
 
-Call this Homepage, or what ever you wanna call the homepage. In page attributes assign it the template **Default Template** and click **Publish**.
+Call this Homepage, or what ever you wanna call the homepage. In page attributes assign it the template **Homepage** and click **Publish**. All other pages should use the **Default Template**.
 
 Goto **Appearance** -> **Customize**.
 
